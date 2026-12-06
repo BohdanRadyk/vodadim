@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin-
+Disallow: /en/admin-
+Disallow: /cabinet.html
+Disallow: /checkout.html
+Sitemap: https://vodadim.lviv.ua/sitemap.xml
