@@ -1,0 +1,3 @@
+<?php get_header(); ?>
+<main id="main"><div class="container" style="padding:96px 16px;text-align:center"><div style="width:120px;margin:0 auto 24px"><?php echo vd_bottle(19, 160); ?></div><h1 class="h2"><?php te('Сторінку не знайдено', 'Page not found'); ?></h1><p class="lead" style="margin:12px auto 28px;max-width:520px"><?php te('Можливо, її перенесли. Почніть з головної або каталогу.', 'It may have moved. Start from the home page or the catalog.'); ?></p><a class="btn btn-primary" href="<?php echo esc_url(vd_url('')); ?>"><?php te('На головну', 'Back to home'); ?></a> <a class="btn btn-ghost" href="<?php echo esc_url(vd_url('catalog')); ?>"><?php te('Каталог', 'Catalog'); ?></a></div></main>
+<?php get_footer();

@@ -1,0 +1,14 @@
+/*
+Theme Name: VodaDim
+Theme URI: https://github.com/BohdanRadyk/vodadim
+Author: Богдан Радик, ст. гр. ІХ-41
+Description: Тема WordPress для сайту доставки питної води «ВодаДім» (Львів). Створена на основі HTML-верстки ЛР4: каталог товарів, тарифи підписок, карта зон доставки, оформлення замовлення, особистий кабінет клієнта, дві мови (UA / EN). Навчальний проєкт з дисципліни «Веборієнтовані платформи», НУ «Львівська політехніка».
+Version: 1.0.0
+Requires at least: 6.5
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: vodadim
+Tags: one-column, custom-menu, featured-images, translation-ready, e-commerce
+*/
+/* Основні стилі теми — у файлі assets/style.css (дизайн-система з ЛР3–ЛР4). */
