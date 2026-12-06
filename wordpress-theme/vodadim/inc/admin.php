@@ -20,6 +20,7 @@ add_action('admin_head', function () { ?>
 .vd-fields th{width:230px}
 .wp-core-ui select.vd-status-sel{border-radius:999px!important;font-weight:600;font-size:12px;min-height:28px;line-height:1;padding:0 24px 0 10px;border:none!important;box-shadow:none}
 .wp-core-ui select.vd-status-sel.vd-new{background-color:#FFF1E6!important;color:#C4320A!important}.wp-core-ui select.vd-status-sel.vd-conf{background-color:#EEF2F6!important;color:#33465F!important}.wp-core-ui select.vd-status-sel.vd-way{background-color:#EAF4FF!important;color:#0652CC!important}.wp-core-ui select.vd-status-sel.vd-done{background-color:#E7F8EF!important;color:#067647!important}.wp-core-ui select.vd-status-sel.vd-cancel{background-color:#FEECEB!important;color:#B42318!important}
+@media (min-width:1100px){#dashboard-widgets .postbox-container{width:50%!important}#dashboard-widgets #postbox-container-3,#dashboard-widgets #postbox-container-4{display:none}}
 #adminmenu .vd-count{display:inline-block;vertical-align:top;margin-left:4px;padding:0 6px;min-width:18px;height:18px;border-radius:9px;background:#FF8A3D;color:#fff;font-size:11px;line-height:18px;text-align:center}
 </style>
 <?php });
