@@ -411,3 +411,16 @@ html.big-font body{font-size:18px}
 }
 @media (max-width:992px){ .adm-body > div, .adm-body > div > div{flex-wrap:wrap} .adm-main{overflow-x:hidden} }
 .drawer-in a.dl{display:flex;gap:10px;align-items:center}
+
+/* ---------- кабінет / акаунти (доповнення) ---------- */
+.notice.red{background:#FEECEB;color:#B42318}
+.notice.hidden,.empty.hidden{display:none}
+[data-cab][hidden]{display:none}
+.addr-card{padding:20px 22px;display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.addr-card .del{border:none;background:none;color:var(--muted);font-size:14px;cursor:pointer;padding:6px 10px;border-radius:10px}
+.addr-card .del:hover{background:#FEECEB;color:#B42318}
+.sub-actions{display:flex;gap:8px;flex-wrap:wrap}
+.hero-empty{padding:28px;display:flex;gap:20px;align-items:center;background:#F5F8FC;border:1px dashed #C9D6E6;box-shadow:none}
+.acc-on{border-color:var(--blue)!important;color:var(--blue)!important}
+@media (max-width:640px){.addr-card,.hero-empty{flex-wrap:wrap}.hero-empty>div[style*="flex:1"]{flex:1 1 calc(100% - 80px)!important}.sub-actions{width:100%}}
+.empty svg{display:block;margin:0 auto}
